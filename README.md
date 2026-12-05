@@ -16,6 +16,8 @@ I build computer-vision systems end to end, from data capture and labeling to de
 
 - [bone_fracture_image_classification](https://github.com/nikolamilovic1/bone_fracture_image_classification): fracture classification on X-rays with five backbones (CNN, ResNet50, EfficientNet, ViT, DINOv2), PyTorch Lightning, Hydra configs, Grad-CAM and a Gradio demo.
 - [py_nlp_search](https://github.com/nikolamilovic1/py_nlp_search): natural-language product search. A local LLM (Mistral via Ollama) turns shopping queries into validated JSON filters.
+- [ecommerce](https://github.com/nikolamilovic1/ecommerce): a React storefront whose search box calls py_nlp_search and shows how each query was understood.
+- [meeting-transcriber](https://github.com/nikolamilovic1/meeting-transcriber): a desktop app (Electron) for live meeting transcription with speaker labels, using Soniox real-time speech recognition.
 - [Fain-Tech/lowdata-pcb-nas](https://github.com/Fain-Tech/lowdata-pcb-nas): low-data PCB defect detection with neural architecture search, built in the ENFIELD project. My contributions there are under my work account, [@nikolamilovic-ft](https://github.com/nikolamilovic-ft).
 
 ## Contact
