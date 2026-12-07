@@ -15,6 +15,7 @@ I build computer-vision systems end to end, from data capture and labeling to de
 ## Projects
 
 - [bone_fracture_image_classification](https://github.com/nikolamilovic1/bone_fracture_image_classification): fracture classification on X-rays with five backbones (CNN, ResNet50, EfficientNet, ViT, DINOv2), PyTorch Lightning, Hydra configs, Grad-CAM and a Gradio demo.
+- [rag-docs-assistant](https://github.com/nikolamilovic1/rag-docs-assistant): question answering over PDFs with page citations (RAG). Hybrid search (BM25 and embeddings) in Chroma, Qwen3 4B through Ollama, FastAPI with a web UI, and an evaluation set: 93% correct answers on the EU AI Act.
 - [py_nlp_search](https://github.com/nikolamilovic1/py_nlp_search): natural-language product search. A local LLM (Mistral via Ollama) turns shopping queries into validated JSON filters.
 - [ecommerce](https://github.com/nikolamilovic1/ecommerce): a React storefront whose search box calls py_nlp_search and shows how each query was understood.
 - [meeting-transcriber](https://github.com/nikolamilovic1/meeting-transcriber): a desktop app (Electron) for live meeting transcription with speaker labels, using Soniox real-time speech recognition.
