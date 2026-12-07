@@ -1,6 +1,6 @@
 # Nikola Milović
 
-Machine Learning Engineer · Computer Vision & Edge AI · Montenegro
+AI/Machine Learning Engineer · Computer Vision & Edge AI · Montenegro
 
 I build computer-vision systems end to end, from data capture and labeling to deployment on edge devices (NVIDIA Jetson) and in the cloud. I led a computer-vision team and a work package in ENFIELD, a Horizon Europe AI network of excellence, and co-authored research on efficient AI for edge hardware. I have applied this work to industrial inspection, medical imaging and solar energy forecasting.
 
